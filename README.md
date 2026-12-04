@@ -1,5 +1,6 @@
 ᯓ
 Hi ! I'm a bobette kin ! C+h and bmf pls ! Ი𐑼
+I am a demiboy , sometimes a demigirl , I'm also aroace and bisexual !
 
 dni : pro shippers, dark shippers, racists, homophobes, qw*l & r*x supporters and skin stealers .
 
